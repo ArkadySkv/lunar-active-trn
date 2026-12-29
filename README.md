@@ -1,6 +1,6 @@
 # Sub-Microsecond Projective–Tropical Crater Navigation, Variational Plume Gating, and 3D HJB Hover-Slam for Autonomous Lunar Landing
 
-[![DOI](https://zenodo.org)](https://doi.org)
+[![DOI][[https://doi.org](https://zenodo.org/records/25741229)]
 [![License: MIT](https://shields.io)](LICENSE)
 
 **Author:** Arkadii O. Skvortsov  
