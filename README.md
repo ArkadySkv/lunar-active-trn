@@ -1,7 +1,6 @@
 # Sub-Microsecond Projective–Tropical Crater Navigation, Variational Plume Gating, and 3D HJB Hover-Slam for Autonomous Lunar Landing
 
-**Author:** Arkadii O. Skvortsov  
-**Date:** December 29, 2026
+Paper: [10.5281/zenodo.25741229](10.5281/zenodo.25741229)
 
 ## Overview
 This repository provides the complete mathematical formulation, 6-DOF powered-descent simulator, register-resident C++/CUDA flight kernel, and reproducible verification notebook for autonomous pinpoint lunar landing without GNSS.
