@@ -3,9 +3,6 @@
 [![DOI][[https://doi.org](https://zenodo.org/records/25741229)]
 [![License: MIT](https://shields.io)](LICENSE)
 
-**Author:** Arkadii O. Skvortsov  
-**Preprint (Zenodo):** [https://doi.org](https://doi.org)
-
 ## Overview
 This repository provides the mathematical formulation, 6-DOF powered-descent simulator, register-resident C++/CUDA flight kernel (`csrc/lunar_trn_hjb_kernel.cu`), and reproducible verification suite for autonomous pinpoint lunar landing without external GNSS.
 
