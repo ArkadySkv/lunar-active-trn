@@ -1,4 +1,4 @@
-import os, sys, math
+import math
 import numpy as np
 from itertools import combinations
 from models.projective_crater_rp2 import ellipse_params_to_conic_matrix, compute_triad_pgl3_invariants

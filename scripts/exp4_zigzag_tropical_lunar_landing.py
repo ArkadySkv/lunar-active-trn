@@ -5,7 +5,6 @@ Experiment 4: ZigZag Persistent Homology (H1 Crater Cycles) + Matrix-Free Tropic
 import os
 import sys
 import math
-import time
 import numpy as np
 from itertools import combinations
 from models.projective_crater_rp2 import (

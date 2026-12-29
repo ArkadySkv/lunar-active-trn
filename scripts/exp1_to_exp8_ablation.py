@@ -1,4 +1,4 @@
-import os, math
+import math
 import numpy as np
 import matplotlib
 matplotlib.use("Agg")
