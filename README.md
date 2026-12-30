@@ -32,7 +32,7 @@ All comparative baselines share strict zero-confound experimental invariants (Δ
 | **App. 8 (Ours): Active-TRN + 3D HJB Hover-Slam Flare** | **1.23** | **0.40** | **42.8** | **0.14** | **100.0%** |
 
 ### 3. Single-Lander Latency (B = 1) & Register-Resident C++/CUDA Kernel (`results/exp9_latency.json`)
-- **Single Flight Processor (B = 1):** Complete perception-to-thrust loop executes in **`0.238 ms`** (`0.212 ms` zig-zag conic fitting, `0.026 ms` \(\mathrm{PGL}(3)\) invariants, `0.44 µs` HJB guidance) — **210× real-time margin** inside a 20 Hz (50 ms) avionics budget.
+- **Single Flight Processor (B = 1):** Analytical HJB guidance executes in sub-microsecond time (**`0.44 µs`**), and the complete perception-to-thrust loop runs in **`0.238 ms`** (`0.212 ms` zig-zag conic fitting, `0.026 ms` \(\mathrm{PGL}(3)\) invariants, `0.44 µs` HJB guidance) — **210× real-time margin** inside a 20 Hz (50 ms) avionics budget.
 - **Parallel Batch Reachability (B = 4,096 trajectories):** Register-resident CUDA kernel (`nvcc -O3 --use_fast_math`) executes in **`0.0226 ms`** (**`0.006 µs / lander`**) with **`1.2e-5 m`** FP32–FP64 position equivalence.
 
 ### 4. Full 6-DOF Rigid-Body Euler Dynamics & 1280× 1024 Image Sobel Pipeline (N = 50, `results/exp11_full6dof_vision.json`)
