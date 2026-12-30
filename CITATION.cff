@@ -1,0 +1,9 @@
+cff-version: 1.0.0
+message: "If you use this software or benchmark suite, please cite it as below."
+title: "Projective Tropical Crater Navigation and Active Pontryagin-HJB Guidance for Pinpoint Lunar Landing"
+type: software
+authors:
+  - family-names: "Authors"
+    given-names: "Arkadii Skvortsov / Independent Autonomous Systems & Geometric AI Researcher,"
+date-released: "2026-12-29"
+license: "MIT"
