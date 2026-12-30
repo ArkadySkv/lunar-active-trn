@@ -1,0 +1,17 @@
+{
+  "single_lander_B1": {
+    "zigzag_3craters_ms": 0.2116,
+    "pgl3_invariants_ms": 0.026,
+    "hjb_guidance_ms": 0.00044,
+    "total_pipeline_ms": 0.238,
+    "max_control_rate_hz": 4201.9,
+    "budget_20hz_ms": 50.0,
+    "headroom_factor": 210.1
+  },
+  "batch_B4096": {
+    "batch_size": 4096,
+    "batch_step_ms": 0.0226,
+    "per_lander_us": 0.006,
+    "throughput_steps_per_sec": 180848976.0
+  }
+}

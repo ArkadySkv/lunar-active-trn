@@ -1,0 +1,61 @@
+{
+  "N": 25,
+  "approaches": {
+    "app1_blind": {
+      "label": "Approach 1: Blind IMU + Continuous ZEM/ZEV",
+      "mean_miss_m": 299.297,
+      "mean_vz_ms": 21.512,
+      "mean_fuel_kg": 31.19,
+      "mean_nav_err_m": 270.53,
+      "safe_rate_pct": 0.0
+    },
+    "app2_ekf_zem": {
+      "label": "Approach 2: 6-DOF EKF (6x6 Cov) + Apollo ZEM/ZEV",
+      "mean_miss_m": 0.488,
+      "mean_vz_ms": 19.473,
+      "mean_fuel_kg": 30.73,
+      "mean_nav_err_m": 1.29,
+      "safe_rate_pct": 0.0
+    },
+    "app3_frame_trn": {
+      "label": "Approach 3: Frame-by-Frame PGL(3) TRN + ZEM/ZEV",
+      "mean_miss_m": 0.75,
+      "mean_vz_ms": 21.741,
+      "mean_fuel_kg": 34.12,
+      "mean_nav_err_m": 4.06,
+      "safe_rate_pct": 0.0
+    },
+    "app4_joint_no_gate": {
+      "label": "Approach 4: Joint 3-Crater Rim (No Plume Gate)",
+      "mean_miss_m": 1.225,
+      "mean_vz_ms": 20.104,
+      "mean_fuel_kg": 30.66,
+      "mean_nav_err_m": 0.236,
+      "safe_rate_pct": 0.0
+    },
+    "app6_gate_zem": {
+      "label": "Approach 6: Active Plume Gate + Cont. ZEM/ZEV",
+      "mean_miss_m": 0.368,
+      "mean_vz_ms": 18.379,
+      "mean_fuel_kg": 30.72,
+      "mean_nav_err_m": 0.042,
+      "safe_rate_pct": 0.0
+    },
+    "app7_hjb_no_flare": {
+      "label": "Approach 7: Pontryagin-HJB (No Soft Flare)",
+      "mean_miss_m": 0.568,
+      "mean_vz_ms": 2.423,
+      "mean_fuel_kg": 38.06,
+      "mean_nav_err_m": 0.057,
+      "safe_rate_pct": 0.0
+    },
+    "app8_ours_full": {
+      "label": "Approach 8 (Ours): Active-TRN + 3D HJB Flare",
+      "mean_miss_m": 1.234,
+      "mean_vz_ms": 0.399,
+      "mean_fuel_kg": 42.76,
+      "mean_nav_err_m": 0.14,
+      "safe_rate_pct": 100.0
+    }
+  }
+}

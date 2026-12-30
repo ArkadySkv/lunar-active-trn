@@ -1,0 +1,236 @@
+{
+  "N": 500,
+  "architectures": {
+    "app2_ekf_zem": {
+      "label": "1. 6-DOF EKF (6x6 Cov) + Apollo ZEM/ZEV",
+      "mean_miss_m": 0.453,
+      "p99_miss_m": 1.214,
+      "max_miss_m": 1.529,
+      "mean_vz_ms": 19.459,
+      "mean_fuel_kg": 30.8,
+      "mean_nav_err_m": 0.864,
+      "safe_rate_pct": 0.0,
+      "n_failures": 500,
+      "failure_taxonomy": [
+        {
+          "seed": 1000,
+          "miss_m": 0.274,
+          "vz_ms": 19.447,
+          "reason": "hard_touchdown_vz_gt_1.5ms"
+        },
+        {
+          "seed": 1001,
+          "miss_m": 0.593,
+          "vz_ms": 19.25,
+          "reason": "hard_touchdown_vz_gt_1.5ms"
+        },
+        {
+          "seed": 1002,
+          "miss_m": 0.404,
+          "vz_ms": 19.817,
+          "reason": "hard_touchdown_vz_gt_1.5ms"
+        },
+        {
+          "seed": 1003,
+          "miss_m": 0.534,
+          "vz_ms": 19.284,
+          "reason": "hard_touchdown_vz_gt_1.5ms"
+        },
+        {
+          "seed": 1004,
+          "miss_m": 0.111,
+          "vz_ms": 19.746,
+          "reason": "hard_touchdown_vz_gt_1.5ms"
+        },
+        {
+          "seed": 1005,
+          "miss_m": 0.086,
+          "vz_ms": 19.26,
+          "reason": "hard_touchdown_vz_gt_1.5ms"
+        },
+        {
+          "seed": 1006,
+          "miss_m": 0.345,
+          "vz_ms": 20.208,
+          "reason": "hard_touchdown_vz_gt_1.5ms"
+        },
+        {
+          "seed": 1007,
+          "miss_m": 0.454,
+          "vz_ms": 19.53,
+          "reason": "hard_touchdown_vz_gt_1.5ms"
+        },
+        {
+          "seed": 1008,
+          "miss_m": 0.366,
+          "vz_ms": 20.029,
+          "reason": "hard_touchdown_vz_gt_1.5ms"
+        },
+        {
+          "seed": 1009,
+          "miss_m": 0.722,
+          "vz_ms": 19.85,
+          "reason": "hard_touchdown_vz_gt_1.5ms"
+        }
+      ]
+    },
+    "ekf_lcvx": {
+      "label": "2. 6-DOF EKF (6x6 Cov) + 30-Node Clarabel LCvx",
+      "mean_miss_m": 9.72,
+      "p99_miss_m": 29.091,
+      "max_miss_m": 34.423,
+      "mean_vz_ms": 4.392,
+      "mean_fuel_kg": 103.48,
+      "mean_nav_err_m": 0.302,
+      "safe_rate_pct": 7.4,
+      "n_failures": 463,
+      "failure_taxonomy": [
+        {
+          "seed": 1000,
+          "miss_m": 15.164,
+          "vz_ms": 5.613,
+          "reason": "lateral_miss_gt_5m"
+        },
+        {
+          "seed": 1002,
+          "miss_m": 15.064,
+          "vz_ms": 6.262,
+          "reason": "lateral_miss_gt_5m"
+        },
+        {
+          "seed": 1003,
+          "miss_m": 17.528,
+          "vz_ms": 7.251,
+          "reason": "lateral_miss_gt_5m"
+        },
+        {
+          "seed": 1004,
+          "miss_m": 6.394,
+          "vz_ms": 0.478,
+          "reason": "lateral_miss_gt_5m"
+        },
+        {
+          "seed": 1005,
+          "miss_m": 10.366,
+          "vz_ms": 5.063,
+          "reason": "lateral_miss_gt_5m"
+        },
+        {
+          "seed": 1006,
+          "miss_m": 7.35,
+          "vz_ms": 4.414,
+          "reason": "lateral_miss_gt_5m"
+        },
+        {
+          "seed": 1007,
+          "miss_m": 12.566,
+          "vz_ms": 2.063,
+          "reason": "lateral_miss_gt_5m"
+        },
+        {
+          "seed": 1008,
+          "miss_m": 11.69,
+          "vz_ms": 5.11,
+          "reason": "lateral_miss_gt_5m"
+        },
+        {
+          "seed": 1009,
+          "miss_m": 7.324,
+          "vz_ms": 2.677,
+          "reason": "lateral_miss_gt_5m"
+        },
+        {
+          "seed": 1010,
+          "miss_m": 12.321,
+          "vz_ms": 1.055,
+          "reason": "lateral_miss_gt_5m"
+        }
+      ]
+    },
+    "ours_nav_lcvx": {
+      "label": "3. Ours-Nav (Active-TRN) + 30-Node Clarabel LCvx",
+      "mean_miss_m": 10.482,
+      "p99_miss_m": 30.025,
+      "max_miss_m": 33.012,
+      "mean_vz_ms": 5.893,
+      "mean_fuel_kg": 110.14,
+      "mean_nav_err_m": 0.032,
+      "safe_rate_pct": 2.8,
+      "n_failures": 486,
+      "failure_taxonomy": [
+        {
+          "seed": 1000,
+          "miss_m": 2.279,
+          "vz_ms": 14.065,
+          "reason": "hard_touchdown_vz_gt_1.5ms"
+        },
+        {
+          "seed": 1001,
+          "miss_m": 12.36,
+          "vz_ms": 5.133,
+          "reason": "lateral_miss_gt_5m"
+        },
+        {
+          "seed": 1002,
+          "miss_m": 9.859,
+          "vz_ms": 5.283,
+          "reason": "lateral_miss_gt_5m"
+        },
+        {
+          "seed": 1003,
+          "miss_m": 28.996,
+          "vz_ms": 6.261,
+          "reason": "lateral_miss_gt_5m"
+        },
+        {
+          "seed": 1004,
+          "miss_m": 7.81,
+          "vz_ms": 12.332,
+          "reason": "lateral_miss_gt_5m"
+        },
+        {
+          "seed": 1005,
+          "miss_m": 2.201,
+          "vz_ms": 2.54,
+          "reason": "hard_touchdown_vz_gt_1.5ms"
+        },
+        {
+          "seed": 1006,
+          "miss_m": 24.862,
+          "vz_ms": 7.057,
+          "reason": "lateral_miss_gt_5m"
+        },
+        {
+          "seed": 1007,
+          "miss_m": 8.41,
+          "vz_ms": 1.394,
+          "reason": "lateral_miss_gt_5m"
+        },
+        {
+          "seed": 1008,
+          "miss_m": 11.837,
+          "vz_ms": 7.191,
+          "reason": "lateral_miss_gt_5m"
+        },
+        {
+          "seed": 1009,
+          "miss_m": 7.054,
+          "vz_ms": 1.214,
+          "reason": "lateral_miss_gt_5m"
+        }
+      ]
+    },
+    "app8_ours_full": {
+      "label": "4. Ours-Full (Active-TRN + 3D HJB Flare)",
+      "mean_miss_m": 1.136,
+      "p99_miss_m": 3.449,
+      "max_miss_m": 4.919,
+      "mean_vz_ms": 0.386,
+      "mean_fuel_kg": 43.08,
+      "mean_nav_err_m": 0.133,
+      "safe_rate_pct": 100.0,
+      "n_failures": 0,
+      "failure_taxonomy": []
+    }
+  }
+}

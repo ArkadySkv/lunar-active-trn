@@ -1,0 +1,13 @@
+{
+  "N": 50,
+  "pipeline": "Full 6-DOF Rigid-Body Euler Attitude Dynamics (3.5cm CG thrust offset + RCS/RW PID) + 1280x1024 Shaded Image Sobel Edge Extraction",
+  "mean_miss_m": 2.09,
+  "p99_miss_m": 4.566,
+  "max_miss_m": 4.787,
+  "mean_vz_ms": 0.376,
+  "mean_fuel_kg": 43.39,
+  "mean_nav_err_m": 0.819,
+  "mean_attitude_tracking_err_deg": 0.175,
+  "safe_rate_pct": 100.0,
+  "runtime_sec": 36.54
+}
